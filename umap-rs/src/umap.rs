@@ -53,7 +53,7 @@ impl Umap {
         custom_number_of_epochs: Option<usize>,
     ) -> Umap {
         assert!(
-            custom_number_of_epochs.filter(|&x| x == 0).is_none(),
+            custom_number_of_epochs.is_none_or(|x| x != 0),
             "custom_number_of_epochs, if provided, must be greater than 0"
         );
 

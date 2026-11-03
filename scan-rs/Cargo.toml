@@ -16,9 +16,9 @@ blas-src = { path = "../blas-src" }
 diff-exp = { path = "../diff-exp" }
 flate2 = "*"
 log = "*"
-ndarray = { version = "0.16", features = ["rayon"] }
-ndarray-linalg = "0.17"
-ndarray-stats = "0.6"
+ndarray = { workspace = true, features = ["rayon"] }
+ndarray-linalg.workspace = true
+ndarray-stats.workspace = true
 noisy_float = "0.2"
 num-traits = "0.2"
 rand.workspace = true
@@ -35,10 +35,7 @@ approx = "0.5"
 assert_approx_eq = "*"
 csv = "*"
 flate2 = "*"
-ndarray-npy = { version = "0.9", default-features = false, features = [
-    "npz",
-    "compressed_npz",
-] }
+ndarray-npy.workspace = true
 ordered-float = ">=2, <6"
 serde = { version = "*", features = ["derive"] }
 serde_json = "1.0"

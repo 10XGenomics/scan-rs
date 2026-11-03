@@ -164,7 +164,7 @@ where
             j += 1;
         }
 
-        let svd = SVD::svd(&B, true, true).expect("svd error");
+        let svd = B.svd(true, true).expect("svd error");
         u = svd.0.unwrap();
         sigma = svd.1;
         vt = svd.2.unwrap();

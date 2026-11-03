@@ -12,9 +12,10 @@ workspace = true
 anyhow = "1"
 cephes = { path = "../cephes" }
 csv = { version = "1", optional = true }
+hdf5 = { workspace = true, optional = true }
 hdf5-io = { path = "../hdf5-io", optional = true }
 maplit = { version = "1", optional = true }
-ndarray = { version = "0.16", features = ["rayon"] }
+ndarray = { workspace = true, features = ["rayon"] }
 noisy_float = "0.2"
 num-traits = "0.2"
 scan-types = { path = "../scan-types" }
@@ -22,22 +23,12 @@ serde = { version = "1", features = ["derive"], optional = true }
 snoop = { path = "../snoop" }
 sqz = { path = "../sqz" }
 
-[dependencies.hdf5]
-package = "hdf5-metno"
-git = "https://github.com/10XGenomics/hdf5-rust"
-branch = "main"
-features = ["static", "zlib"]
-optional = true
-
 [dev-dependencies]
 approx = "0.5"
 assert_approx_eq = "1"
 csv = "1"
 flate2 = "1"
-ndarray-npy = { version = "0.9", default-features = false, features = [
-    "npz",
-    "compressed_npz",
-] }
+ndarray-npy.workspace = true
 ordered-float = ">=2, <6"
 rand.workspace = true
 serde = { version = "1", features = ["derive"] }

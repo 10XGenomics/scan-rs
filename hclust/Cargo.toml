@@ -11,6 +11,6 @@ workspace = true
 [dependencies]
 itertools.workspace = true
 kodama = "0.3"
-ndarray = "0.16"
+ndarray.workspace = true
 num-traits = "0.2"
 petgraph = ">=0.6, <1"

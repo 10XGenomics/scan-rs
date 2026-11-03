@@ -24,7 +24,7 @@ include = [
 workspace = true
 
 [dependencies]
-ndarray = "0.16"
+ndarray.workspace = true
 smart-default = "*"
 
 [build-dependencies]

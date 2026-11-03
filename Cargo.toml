@@ -94,5 +94,18 @@ wildcard_imports = "deny"
 
 [workspace.dependencies]
 itertools = ">=0.10"
+ndarray = "0.17"
+ndarray-linalg = "0.18"
+ndarray-npy = { version = "0.10", default-features = false, features = [
+    "npz",
+    "compressed_npz",
+] }
+ndarray-stats = "0.7"
 rand = { version = "0.10", default-features = false }
 rand_distr = "0.6"
+
+[workspace.dependencies.hdf5]
+package = "hdf5-metno"
+git = "https://github.com/10XGenomics/hdf5-rust"
+branch = "main"
+features = ["static", "zlib"]
